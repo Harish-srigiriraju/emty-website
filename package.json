@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.21.2","pg":"^8.13.1"},"description":"emty coming soon site and waitlist API for Railway, single service","engines":{"node":">=20"},"main":"api/server.js","name":"emty-website","private":true,"scripts":{"start":"node api/server.js"},"version":"1.0.0"}
